@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Masud’s Web3 Hub</title>
+  <meta name="description" content="Masud’s Web3 Hub — ক্রিপ্টো এয়ারড্রপ, টেস্টনেট, মাইনিং ও ফার্মিং গাইড।">
+  <style>
+    :root{--bg:#071013;--card:#0d1717;--muted:#99b7a9;--neon:#23d160;--glass:rgba(255,255,255,0.03);--accent:linear-gradient(90deg,#0ff37a,#23d160)}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter, system-ui, -apple-system, 'Noto Sans Bengali', 'Poppins', sans-serif;background:radial-gradient(1200px 600px at 10% 10%, rgba(35,209,96,0.03), transparent), var(--bg);color:#e6efe9;-webkit-font-smoothing:antialiased}
+    .site{max-width:1100px;margin:0 auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,#03210f,#063b2a);display:flex;align-items:center;justify-content:center;color:var(--neon);font-weight:700}
+    .title{font-size:18px;font-weight:700;color:var(--neon)}
+    nav{display:flex;gap:14px}
+    nav a{color:#bfeacc;text-decoration:none;padding:8px;border-radius:8px}
+    nav a:hover{background:rgba(255,255,255,0.02)}
+    .btn{background:var(--neon);color:#04110a;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:700}
+
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:24px;align-items:center;margin-top:36px}
+    .hero-left h1{font-size:42px;margin:0 0 8px;color:var(--neon)}
+    .hero-left p{color:var(--muted);margin:0 0 18px;font-size:16px}
+    .cta{display:flex;gap:12px}
+    .kpi{display:flex;gap:12px;margin-top:24px}
+    .kpi .item{background:var(--card);padding:12px 16px;border-radius:10px;min-width:120px;text-align:center}
+    .kpi .num{font-weight:800;color:var(--neon);font-size:18px}
+
+    .hero-right{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:18px;border-radius:12px;border:1px solid rgba(35,209,96,0.06)}
+    .hero-right h3{margin:0 0 12px}
+    .project-list{display:flex;flex-direction:column;gap:8px}
+    .project{background:var(--glass);padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,0.02);display:flex;justify-content:space-between;align-items:center}
+
+    section{margin-top:40px}
+    h2{font-size:20px;margin:0 0 12px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+    .muted{color:var(--muted)}
+
+    .community-list{display:flex;gap:12px;flex-wrap:wrap}
+    .pill{padding:10px 14px;border-radius:999px;background:#071915;border:1px solid rgba(35,209,96,0.06);color:var(--neon);text-decoration:none}
+
+    .filters{display:flex;gap:8px;margin-bottom:12px}
+    .filter-btn{padding:8px 12px;border-radius:8px;background:transparent;border:1px solid rgba(255,255,255,0.04);color:#cfe9d4;cursor:pointer}
+    .filter-btn.active{background:rgba(35,209,96,0.08);border-color:rgba(35,209,96,0.18);color:var(--neon)}
+
+    footer{margin:50px 0 20px;color:var(--muted);font-size:13px;text-align:center}
+
+    .about-grid{display:grid;grid-template-columns:1fr 320px;gap:18px}
+
+    .modal{position:fixed;left:0;top:0;width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.6);visibility:hidden;opacity:0;transition:opacity .18s ease}
+    .modal.open{visibility:visible;opacity:1}
+    .modal .panel{background:#071818;padding:20px;border-radius:12px;max-width:720px;width:94%;border:1px solid rgba(35,209,96,0.08)}
+
+    @media(max-width:900px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.hero-right{order:2}}
+  </style>
+</head>
+<body>
+  <div class="site">
+    <header>
+      <div class="brand">
+        <div class="logo">M</div>
+        <div>
+          <div class="title">Masud’s Web3 Hub</div>
+          <div class="muted" style="font-size:12px">ওয়েব৩ শেখো, কাজ করো ও আয় করো</div>
+        </div>
+      </div>
+
+      <nav>
+        <a href="#home">হোম</a>
+        <a href="#projects">প্রোজেক্ট</a>
+        <a href="#community">কমিউনিটি</a>
+        <a href="#about">আমার সম্পর্কে</a>
+        <a class="btn" href="https://t.me/Masudais">যোগ দিন</a>
+      </nav>
+    </header>
+
+    <main id="home" class="hero">
+      <div class="hero-left">
+        <h1>Mining Airdrop & Testnet Hub</h1>
+        <p class="muted">ক্রিপ্টো এয়ারড্রপ, টেস্টনেট, মাইনিং ও ফার্মিং — সব সুযোগ এক জায়গায়। বিনামূল্যে টোকেন পেতে আজই যোগ দিন!</p>
+        <div class="cta">
+          <a class="btn" href="#projects">শুরু করুন</a>
+          <a class="btn" style="background:transparent;color:var(--neon);border:1px solid rgba(35,209,96,0.12)" href="#about">গাইড দেখুন</a>
+        </div>
+
+        <div class="kpi">
+          <div class="item"><div class="num">50+</div><div class="muted">সক্রিয় প্রোজেক্ট</div></div>
+          <div class="item"><div class="num">10K+</div><div class="muted">সদস্য</div></div>
+          <div class="item"><div class="num">95%</div><div class="muted">সফলতার হার</div></div>
+        </div>
+      </div>
+
+      <aside class="hero-right">
+        <h3>লাইভ প্রোজেক্টস</h3>
+        <div class="project-list">
+          <div class="project"><div><strong>PulseChain Testnet</strong><div class="muted" style="font-size:12px">Faucet + Tasks</div></div><div style="color:var(--neon)">Live</div></div>
+          <div class="project"><div><strong>LayerZero Points</strong><div class="muted" style="font-size:12px">Campaign</div></div><div style="color:#ffd166">Ongoing</div></div>
+          <div class="project"><div><strong>Arbitrum Bridge Quest</strong><div class="muted" style="font-size:12px">Tutorial</div></div><div style="color:var(--muted)">Soon</div></div>
+        </div>
+      </aside>
+    </main>
+
+    <section id="projects">
+      <h2>প্রোজেক্ট সমূহ</h2>
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">সবগুলো</button>
+        <button class="filter-btn" data-filter="airdrop">Airdrop</button>
+        <button class="filter-btn" data-filter="testnet">Testnet</button>
+        <button class="filter-btn" data-filter="mining">Mining</button>
+        <button class="filter-btn" data-filter="farming">Farming</button>
+      </div>
+      <div class="grid" id="projectsGrid">
+        <div class="card" data-type="airdrop">
+          <h3>PulseChain Testnet</h3>
+          <p class="muted">Faucet ও টাস্ক করে টোকেনগুলি পান। কিভাবে যোগ দেবেন — বিস্তারিত গাইড আছে।</p>
+          <p><a class="pill" href="#" onclick="openProject(event,'PulseChain Testnet','Faucet + step tasks. Use your wallet to claim faucet and submit tx for rewards.');">Details</a> <a class="pill" href="https://pulse.social">Join</a></p>
+        </div>
+        <div class="card" data-type="testnet">
+          <h3>LayerZero Points Quest</h3>
+          <p class="muted">কমপেন পয়েন্ট সংগ্রহ করে রিওয়ার্ড নিন। স্টেপ-বাই-স্টেপ টিউটোরিয়াল।</p>
+          <p><a class="pill" href="#" onclick="openProject(event,'LayerZero Points','Complete bridge and messaging tasks to collect points.');">Details</a> <a class="pill" href="https://layerzero.network">Join</a></p>
+        </div>
+        <div class="card" data-type="mining">
+          <h3>Arbitrum Bridge Quest</h3>
+          <p class="muted">ব্রিজ ব্যবহার করে পুরস্কার কামান — নিরাপদ নির্দেশিকা।</p>
+          <p><a class="pill" href="#" onclick="openProject(event,'Arbitrum Bridge Quest','Bridge tokens and follow the tutorial to earn rewards.');">Details</a> <a class="pill" href="https://arbitrum.io">Join</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="community">
+      <h2>কমিউনিটিতে যুক্ত হন</h2>
+      <p class="muted">নিউজ, লাইভ টাস্ক, ও টিউটোরিয়াল পেতে এগুলোতে জয়েন করুন।</p>
+      <div class="community-list">
+        <a class="pill" href="https://t.me/Masudais" target="_blank">Telegram</a>
+        <a class="pill" href="https://discord.gg/web3hub" target="_blank">Discord</a>
+        <a class="pill" href="https://x.com/Masud_mv" target="_blank">Twitter / X</a>
+        <a class="pill" href="https://t.me/Masudais" id="join">Project Submit Form</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>আমার সম্পর্কে</h2>
+      <div class="about-grid">
+        <div>
+          <p>হাই, আমি মাসুদ — একজন passionate Crypto Explorer। আমি Airdrop, Mining, Farming ও Testnet প্রজেক্টে কাজ করি এবং নতুনদের সাহায্য করতে পছন্দ করি।</p>
+          <p class="muted">এই হাবটি আমি তৈরি করেছি যাতে সবাই সহজে Web3-এ প্রবেশ করতে পারে — ফ্রি টাস্ক করে, শিখে ও আয় করতে পারে।</p>
+          <h3>সেবা</h3>
+          <ul>
+            <li>প্রোজেক্ট লিস্টিং ও যাচাই</li>
+            <li>স্টেপ-বাই-স্টেপ গাইড</li>
+            <li>কমিউনিটি সাপোর্ট</li>
+            <li>Security tips ও scam-prevention</li>
+          </ul>
+        </div>
+        <aside class="card">
+          <h3>Contact</h3>
+          <p class="muted">📧 Email: <a href="mailto:armasud057@gmail.com">armasud057@gmail.com</a></p>
+          <p class="muted">💬 Telegram: <a href="https://t.me/Masudais">@Masudais</a></p>
+          <p class="muted">🕊️ X: <a href="https://x.com/Masud_mv">@Masud_mv</a></p>
+          <p class="muted">📱 Phone: <a href="tel:+8801811115639">+8801811115639</a></p>
+          <p><a class="btn" href="https://t.me/Masudais">Join the Hub</a></p>
+        </aside>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="yr"></span> Masud’s Web3 Hub — Use at your own risk. Never share private keys.<br>
+      Contact: <a href="mailto:armasud057@gmail.com">armasud057@gmail.com</a> | Telegram: <a href="https://t.me/Masudais">@Masudais</a> | X: <a href="https://x.com/Masud_mv">@Masud_mv</a>
+    </footer>
+  </div>
+
+  <div id="modal" class="modal" role="dialog" aria-hidden="true">
+    <div class="panel">
+      <h3 id="modalTitle">প্রোজেক্ট</h3>
+      <p id="modalBody" class="muted"></p>
+      <p style="margin-top:12px"><a class="btn" id="modalJoin" href="#" target="_blank">Join Project</a> <button class="filter-btn" onclick="closeModal()">Close</button></p>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('yr').textContent=new Date().getFullYear();
+
+    const filterBtns=document.querySelectorAll('.filter-btn');
+    const cards=document.querySelectorAll('#projectsGrid .card');
+    filterBtns.forEach(b=>b.addEventListener('click',()=>{
+      filterBtns.forEach(x=>x.classList.remove('active'));
+      b.classList.add('active');
+      const f=b.getAttribute('data-filter');
+      cards.forEach(c=>{if(f==='all'||c.getAttribute('data-type')===f)c.style.display='block';else c.style.display='none';});
+    }));
+
+    function openProject(e,title,body){
+      e.preventDefault();
+      document.getElementById('modalTitle').textContent=title;
+      document.getElementById('modalBody').textContent=body;
+      document.getElementById('modalJoin').href='#';
+      document.getElementById('modal').classList.add('open');
+      document.getElementById('modal').setAttribute('aria-hidden','false');
+    }
+    function closeModal(){document.getElementById('modal').classList.remove('open');document.getElementById('modal').setAttribute('aria-hidden','true');}
+    function openJoin(url){window.open(url,'_blank');}
+  </script>
+</body>
+</html>
